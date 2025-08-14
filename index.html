@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ku" data-theme="coffee">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./index.css" />
+    <title>هێرش بۆ ڕیکلام</title>
+  </head>
+  <body>
+    <header class="navbar bg-base-100 shadow-sm" dir="ltr">
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h7"
+              />
+            </svg>
+          </div>
+          <ul
+            tabindex="0"
+            class="!menu menu-sm dropdown-content bg-base-100 rounded-box !z-1 !mt-5 !ml-2 w-52 !p-2 shadow"
+            dir="rtl"
+          >
+            <li><a>پەڕەی سەرەکی</a></li>
+            <li><a>دەربارە</a></li>
+            <li><a>پەیوەندی</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="navbar-end">
+        <a class="btn btn-ghost !text-lg">هێرش بۆ ڕیکلام</a>
+      </div>
+    </header>
+
+    <section class="hero bg-base-200 min-h-screen">
+      <div
+        class="hero-content flex-col lg:flex-row justify-center items-center lg:gap-8"
+      >
+        <img src="./logo.png" class="max-w-sm rounded-lg" />
+        <div class="flex flex-col items-center text-center gap-5">
+          <h1 class="text-3xl font-bold">
+            ڕیکلامێکی زۆرتر... کاریگەرییەکی زۆرتر
+          </h1>
+          <p class="py-6">هێرش بۆ هەموو جۆرێک لە چاپ و ڕیکلامی تایبەتی</p>
+          <button
+            onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });"
+            class="btn btn-primary min-w-62"
+          >
+            پەیوەندی بکە
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section !px-3" id="features">
+      <h2 class="text-lg !mt-5 !mb-0 !pb-0">تایبەتمەندییەکان</h2>
+      <div class="features">
+        <div
+          class="card bg-secondary hover:scale-[1.1] transition-transform duration-300 ease-in-out"
+        >
+          <h3>تیمێکی پیشەیی</h3>
+          <p>ئیشکردن بە ستافی شارەزای گرافیک و چاپ</p>
+        </div>
+        <div
+          class="card bg-secondary hover:scale-[1.1] transition-transform duration-300 ease-in-out"
+        >
+          <h3>چاپی بەرز کوالێتی</h3>
+          <p>کارت، فۆڵدەر، بانەر، ڕیکلامی ڕووی خۆڵ</p>
+        </div>
+        <div
+          class="card bg-secondary hover:scale-[1.1] transition-transform duration-300 ease-in-out"
+        >
+          <h3>ڕاهێنانی دیزاین</h3>
+          <p>دیزاینی تایبەتی بۆ هەر شێوەیەک لە ڕیکلام</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section !px-3" id="services">
+      <h2 class="text-lg !mt-5 !mb-0 !pb-0">خزمەتگوزارییەکان</h2>
+      <div class="services">
+        <div
+          class="card bg-secondary hover:scale-[1.1] transition-transform duration-300 ease-in-out"
+        >
+          <h3>چاپی UV</h3>
+          <p>چاپی درەوشاو و بەرزتایبەتی بۆ کارت و فۆڵدەر</p>
+        </div>
+        <div
+          class="card bg-secondary hover:scale-[1.1] transition-transform duration-300 ease-in-out"
+        >
+          <h3>چاپی بانەر و فلێکس</h3>
+          <p>چاپی قەبارە گەورە بۆ ڕیکلامە بازاڕیەکان</p>
+        </div>
+        <div
+          class="card bg-secondary hover:scale-[1.1] transition-transform duration-300 ease-in-out"
+        >
+          <h3>چاپی جل و تی‌شێرت</h3>
+          <p>بۆ بڕاندکردنی کەسایەتی و ڕیکلامی گشتی</p>
+        </div>
+        <div
+          class="card bg-secondary hover:scale-[1.1] transition-transform duration-300 ease-in-out"
+        >
+          <h3>ڕیکلامی دیجیتاڵ</h3>
+          <p>ڕاهێنان و دیزاینی پۆست و ڤیدیۆی تەنیشتی</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="!p-5 bg-base-200 !mt-2" id="contact">
+      <h2>پەیوەندی</h2>
+      <p>
+        ناونیشان: سلێمانی، شەقامی ئۆرزدی، بەرامبەر کەباب وەلی<br />
+        تەلەفون: <a href="https://wa.me/9647701923410">0770 192 3410 (واتساپ)</a
+        ><br />
+        ئیمەیڵ: herish.ads@gmail.com
+      </p>
+      <form action="#" method="post">
+        <input
+          class="input !p-2 w-full"
+          type="text"
+          placeholder="ناوت بنوسە"
+          required
+        />
+        <input
+          class="input !p-2 w-full"
+          type="email"
+          placeholder="ئیمەیڵەکەت بنوسە"
+          required
+        />
+        <textarea
+          class="input !p-2 min-h-[10rem] w-full"
+          rows="5"
+          placeholder="نامەکەت بنوسە..."
+          required
+        ></textarea>
+        <button class="btn btn-primary" type="submit">ناردن</button>
+      </form>
+    </section>
+
+    <footer
+      class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content !p-4"
+    >
+      <aside>
+        <p>&copy; 2025 هێرش بۆ ڕیکلام - هەموو مافەکان پارێزراون</p>
+      </aside>
+    </footer>
+  </body>
+</html>
